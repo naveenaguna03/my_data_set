@@ -1,0 +1,3 @@
+{"order_id": 3001, "customer": {"name": "Sita"}, "items": [{"name": "Widget A", "price": 50}]}
+{"order_id": 3002, "customer": {"name": "Ram"}, "items": [{"name": "Widget B", "price": 30}]}
+{"order_id": 3003, "customer": {"name": "Lakshman"}, "items": [{"name": "Widget C", "price": 20}]}

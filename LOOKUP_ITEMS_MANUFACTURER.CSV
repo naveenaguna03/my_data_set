@@ -1,0 +1,32 @@
+"SRC_ITEM_ID","SRC_ITEM_NAME","SRC_ITEM_DESC","SRC_PRICE","SRC_WHOLESALE_COST","SRC_DISCONTINUED_FLAG","SRC_MANUFACTURER_ID","SRC_DISTRIBUTOR_ID","DISTRIBUTOR_NAME","CONTACT_PERSON","CONTACT_PHONE","CONTACT_EMAIL","manufacturer_name"
+1313,"Regulator System","Air Regulators",250.00,150.00,0,100,2012,"UnderWater Universe","Mike Smith","843-223-4812",,"ram"
+1314,"Second Stage Regulator","Air Regulators",365.00,265.00,0,100,2012,"UnderWater Universe","Mike Smith","843-223-4812",,"ram"
+1330,"Alternate Inflation Unit","Air Regulators",260.00,160.00,0,100,2001,"Zeus Corporation","Jake Richter","665-444-3213",,"ram"
+1390,"First Stage Regulator","Air Regulators",170.00,70.00,0,101,2000,"Alpha Company","Mike Tang","717-444-3213","mike.tang@alpha.com","sham"
+1986,"Depth/Pressure Gauge","Small Instruments",188.00,88.00,0,101,2002,"MacMillan, Inc.","Wendi Nichols","724-123-3213",,"sham"
+2314,"Electronic Console","Small Instruments",390.00,290.00,0,102,2009,"Marine World","Juanita Heflin","505-413-4789",,"susil"
+2341,"Depth/Pressure Gauge","Small Instruments",105.00,5.00,0,102,2004,"Henderson Scuba","Jennifer Jacobs","717-845-2561",,"susil"
+2343,"Personal Dive Sonar","Small Instruments",235.00,135.00,0,102,2006,"SCUBA Heaven","Bernice Davis","401-341-2389","bdavis@scubaheaven.com","susil"
+2350,"Compass Console Mount","Small Instruments",29.00,17.00,0,103,2004,"Henderson Scuba","Jennifer Jacobs","717-845-2561",,"prem"
+2367,"Compass (meter only)","Small Instruments",52.00,48.00,0,104,2008,"UnderWater Sports, Inc.","Susan Lowery","567-662-1150",,"hari"
+2612,"Direct Sighting Computer","Small Instruments",34.95,15.05,0,105,2008,"UnderWater Sports, Inc.","Susan Lowery","567-662-1150",,"rajesh"
+2613,"Dive Computer","Small Instruments",179.00,79.00,0,106,2009,"Marine World","Juanita Heflin","505-413-4789",,
+2619,"Navigation Compass","Small Instruments",19.95,8.05,0,107,2006,"SCUBA Heaven","Bernice Davis","401-341-2389","bdavis@scubaheaven.com",
+2630,"Wrist Band Thermometer","Small Instruments",18.00,8.00,0,108,2007,"WaterWorld","Roger Beard","202-789-1114","roger.beard@waterworld.com",
+3316,"Stabilizing Vest","Buoyancy Compensation",430.00,330.00,0,109,2009,"Marine World","Juanita Heflin","505-413-4789",,
+3326,"Front Clip Stabilizing Vest","Buoyancy Compensation",280.00,180.00,0,110,2003,"Island Finders","Matt Masjedizadeh","301-898-9474","mmasjedizadeh@aol.com","hari"
+3340,"Trim Fit Stabilizing Vest","Buoyancy Compensation",395.00,295.00,1,109,2010,"Jones Brothers","Joseph Kantner","703-345-1234","kantner@jonesbros.com",
+3386,"Welded Seam Stabilizer","Buoyancy Compensation",280.00,180.00,0,108,2011,"UnderWater Fantasy","Sandy Fisher","847-222-8214",,
+5313,"Safety Knife","Tools",41.00,29.00,0,107,2003,"Island Finders","Matt Masjedizadeh","301-898-9474","mmasjedizadeh@aol.com",
+5318,"Medium Titanium Knife","Tools",56.95,43.05,1,106,2009,"Marine World","Juanita Heflin","505-413-4789",,
+5324,"Chisel Point Knife","Tools",41.00,19.00,0,105,2006,"SCUBA Heaven","Bernice Davis","401-341-2389","bdavis@scubaheaven.com","rajesh"
+5349,"Flashlight","Tools",65.00,35.00,0,104,2007,"WaterWorld","Roger Beard","202-789-1114","roger.beard@waterworld.com","hari"
+5356,"Medium Stainless Steel Knife","Tools",70.00,30.00,0,103,2007,"WaterWorld","Roger Beard","202-789-1114","roger.beard@waterworld.com","prem"
+5378,"Divers Knife and Sheath","Tools",70.00,30.00,0,102,2001,"Zeus Corporation","Jake Richter","665-444-3213",,"susil"
+7612,"Krypton Flashlight","Tools",44.95,25.05,0,101,2004,"Henderson Scuba","Jennifer Jacobs","717-845-2561",,"sham"
+7619,"Flashlight (Recharge)","Tools",169.95,69.95,0,100,2012,"UnderWater Universe","Mike Smith","843-223-4812",,"ram"
+7654,"Halogen Flashlight","Tools",59.95,40.05,0,103,2011,"UnderWater Fantasy","Sandy Fisher","847-222-8214",,"prem"
+9312,"60.6 cu ft Tank","Air Tank",179.00,79.00,0,104,2010,"Jones Brothers","Joseph Kantner","703-345-1234","kantner@jonesbros.com","hari"
+9316,"95.1 cu ft Tank","Air Tank",325.00,225.00,1,105,2009,"Marine World","Juanita Heflin","505-413-4789",,"rajesh"
+9318,"71.4 cu ft Tank","Air Tank",195.00,95.00,0,106,2009,"Marine World","Juanita Heflin","505-413-4789",,
+9354,"75.8 cu ft Tank","Air Tank",235.00,135.00,0,107,2007,"WaterWorld","Roger Beard","202-789-1114","roger.beard@waterworld.com",

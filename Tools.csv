@@ -1,0 +1,10 @@
+MANUFACTURER_ID,MANUFACTURER_NAME,ITEM_ID,ITEM_NAME,ITEM_DESC,PRICE,WHOLESALE_COST,DISCONTINUED_FLAG,DISTRIBUTOR_ID
+107,Medallion,5313,Safety Knife,Tools,41,29,0,2003
+106,Acme,5318,Medium Titanium Knife,Tools,57,43,1,2009
+105,Jesper,5324,Chisel Point Knife,Tools,41,19,0,2006
+104,Head,5349,Flashlight,Tools,65,35,0,2007
+103,Spinnaker,5356,Medium Stainless Steel Kn,Tools,70,30,0,2007
+102,Mistral,5378,Divers Knife and Sheath,Tools,70,30,0,2001
+101,OBrien,7612,Krypton Flashlight,Tools,45,25,0,2004
+100,Nike,7619,Flashlight (Recharge),Tools,170,70,0,2012
+103,Spinnaker,7654,Halogen Flashlight,Tools,60,40,0,2011

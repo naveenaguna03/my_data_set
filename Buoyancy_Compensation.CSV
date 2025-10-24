@@ -1,0 +1,5 @@
+MANUFACTURER_ID,MANUFACTURER_NAME,ITEM_ID,ITEM_NAME,ITEM_DESC,PRICE,WHOLESALE_COST,DISCONTINUED_FLAG,DISTRIBUTOR_ID
+109,WindJammer,3316,Stabilizing Vest,Buoyancy Compensation,430,330,0,2009
+110,Monsoon,3326,Front Clip Stabilizing Ve,Buoyancy Compensation,280,180,0,2003
+109,WindJammer,3340,Trim Fit Stabilizing Vest,Buoyancy Compensation,395,295,1,2010
+108,Sportstar,3386,Welded Seam Stabilizer,Buoyancy Compensation,280,180,0,2011

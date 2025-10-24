@@ -1,0 +1,32 @@
+"MANUFACTURER_ID","MANUFACTURER_NAME","ITEM_ID","ITEM_NAME","ITEM_DESC","PRICE","WHOLESALE_COST","DISCONTINUED_FLAG","DISTRIBUTOR_ID"
+100,"Nike",1313,"Regulator System","Air Regulators",250,150,0,2012
+100,"Nike",1314,"Second Stage Regulator","Air Regulators",365,265,0,2012
+100,"Nike",1330,"Alternate Inflation Unit","Air Regulators",260,160,0,2001
+100,"Nike",7619,"Flashlight (Recharge)","Tools",170,70,0,2012
+101,"OBrien",1390,"First Stage Regulator","Air Regulators",170,70,0,2000
+101,"OBrien",1986,"Depth/Pressure Gauge","Small Instruments",188,88,0,2002
+101,"OBrien",7612,"Krypton Flashlight","Tools",45,25,0,2004
+102,"Mistral",2314,"Electronic Console","Small Instruments",390,290,0,2009
+102,"Mistral",2341,"Depth/Pressure Gauge","Small Instruments",105,5,0,2004
+102,"Mistral",2343,"Personal Dive Sonar","Small Instruments",235,135,0,2006
+102,"Mistral",5378,"Divers Knife and Sheath","Tools",70,30,0,2001
+103,"Spinnaker",2350,"Compass Console Mount","Small Instruments",29,17,0,2004
+103,"Spinnaker",5356,"Medium Stainless Steel Knife","Tools",70,30,0,2007
+103,"Spinnaker",7654,"Halogen Flashlight","Tools",60,40,0,2011
+104,"Head",2367,"Compass (meter only)","Small Instruments",52,48,0,2008
+104,"Head",5349,"Flashlight","Tools",65,35,0,2007
+104,"Head",9312,"60.6 cu ft Tank","Air Tank",179,79,0,2010
+105,"Jesper",2612,"Direct Sighting Computer","Small Instruments",35,15,0,2008
+105,"Jesper",5324,"Chisel Point Knife","Tools",41,19,0,2006
+105,"Jesper",9316,"95.1 cu ft Tank","Air Tank",325,225,1,2009
+106,"Acme",2613,"Dive Computer","Small Instruments",179,79,0,2009
+106,"Acme",5318,"Medium Titanium Knife","Tools",57,43,1,2009
+106,"Acme",9318,"71.4 cu ft Tank","Air Tank",195,95,0,2009
+107,"Medallion",2619,"Navigation Compass","Small Instruments",20,8,0,2006
+107,"Medallion",5313,"Safety Knife","Tools",41,29,0,2003
+107,"Medallion",9354,"75.8 cu ft Tank","Air Tank",235,135,0,2007
+108,"Sportstar",2630,"Wrist Band Thermometer","Small Instruments",18,8,0,2007
+108,"Sportstar",3386,"Welded Seam Stabilizer","Buoyancy Compensation",280,180,0,2011
+109,"WindJammer",3316,"Stabilizing Vest","Buoyancy Compensation",430,330,0,2009
+109,"WindJammer",3340,"Trim Fit Stabilizing Vest","Buoyancy Compensation",395,295,1,2010
+110,"Monsoon",3326,"Front Clip Stabilizing Vest","Buoyancy Compensation",280,180,0,2003

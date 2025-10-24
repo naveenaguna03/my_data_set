@@ -1,0 +1,11 @@
+first_name,last_name,email,city,state,country,department,job_title,company,phone,age,salary
+Alice,Smith,user1@example.com,New York,NY,USA,HR,Manager,TechCorp,,22,90638.63
+Bob,Johnson,user2@example.com,Los Angeles,CA,USA,Finance,Analyst,FinServ,,52,54283.96
+Charlie,Williams,user3@example.com,Chicago,IL,USA,IT,Engineer,InnoWorks,,25,86295.31
+David,Brown,user4@example.com,Houston,TX,USA,Marketing,Executive,MarketHub,,54,97894.57
+Eva,Jones,user5@example.com,Phoenix,AZ,USA,Sales,Representative,SalesPro,,43,113040.86
+Frank,Garcia,user6@example.com,Philadelphia,PA,USA,Admin,Coordinator,Adminify,,35,102787.05
+Grace,Miller,user7@example.com,San Antonio,TX,USA,Operations,Director,OpTrack,,45,91623.31
+Helen,Davis,user8@example.com,Dallas,TX,USA,Support,Technician,HelpDesk,,36,69982.08
+Ian,Wilson,user9@example.com,San Diego,CA,USA,Legal,Counsel,LawLink,,49,46475.26
+Julia,Taylor,user10@example.com,San Jose,CA,USA,Research,Scientist,ResLab,,33,51183.01

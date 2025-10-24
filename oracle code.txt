@@ -1,0 +1,88 @@
+create table dept(deptno int, dname varchar(30));
+create table employees(empno int,ename varchar(40),sal float,mgg  int,deptno int ,age int);
+
+insert into dept values(10,'Accounts');
+insert into dept values(20,'Admin');
+insert into dept values(30,'HR');
+insert into dept values(40,'IT');
+
+insert into employees values(1,'Ram',30000,null,30,25);
+insert into employees values(2,'Sham',40000,1, 30,45);
+insert into employees values(3,'Sundar',20000,1,20,55);
+insert into employees values(4,'Sheetal',40000,2,10,18);
+insert into employees values(5,'Raheem',40000,2,10,65);
+insert into employees values(6,'Kulkarni',40000,1,50,25);
+
+commit;
+
+
+select * from employees;
+
+select * from TGT_RE;
+
+select * from TGT_EMP_SORT;
+
+
+select * from TGT_ITEMS_MANU_JOIN;
+
+
+
+
+CREATE TABLE ITEMS_SEQ(SLNO NUMBER(10), ITEM_ID NUMBER(10), ITEM_NAME VARCHAR(20), PRICE NUMBER(10,2));
+
+select * from ITEMS_SEQ;
+
+TRUNCATE TABLE ITEMS_SEQ;
+
+truncate table TGT_ITEMS_MANU_JOIN;
+
+SELECT * FROM TGT_ORDERS;
+
+SELECT * FROM TGT_ITEMS_AGG;
+
+SELECT * FROM TGT_ITEMS_RANK;
+
+CREATE TABLE ITEM_RANK(ITEM_ID NUMBER(10),ITEM_NAME VARCHAR2(30),ITEM_DESC VARCHAR2(30),PRICE NUMBER(10,2), ITEM_RANK NUMBER(10));
+
+ALTER TABLE ITEM_RANK MODIFY  ITEM_RANK VARCHAR2(20);
+SELECT * FROM ITEM_RANK;
+
+SELECT * FROM TGT_EMP;
+
+
+
+DROP TABLE TGT_EMP;
+
+CREATE TABLE TGT_EMP (ID NUMBER(10), NAME VARCHAR2(30),EMAIL VARCHAR2(30));
+
+SELECT * FROM employees_ALL;
+
+create table employees1 as select distinct * from  employees;
+create table employees_all as select * from employees where 10=20;
+
+select * from employees union all SELECT * FROM employees1; 
+
+TRUNCATE TABLE employees_all;
+
+create table TGT_EMPLOYEES as select * from employees where 10 =20;
+
+alter table tgt_employees add  constraint EMPLOYEE_PK primary key(empno);
+
+select * from TGT_EMPLOYEES;
+select * from EMPLOYEES;
+
+insert into employees values (7,'rashma',30000,1,10,25);
+
+update tgt_employees set MGG =3 where MGG is NULL;
+
+update employees set sal =100000 where empno=1;
+update employees set sal =546000 where empno=2;
+update employees set sal =330898 where empno=3;
+
+commit;
+
+
+select * from employees where empno=200;
+
+
+-----------------------------------------------------

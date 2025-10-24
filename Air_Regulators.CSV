@@ -1,0 +1,5 @@
+MANUFACTURER_ID,MANUFACTURER_NAME,ITEM_ID,ITEM_NAME,ITEM_DESC,PRICE,WHOLESALE_COST,DISCONTINUED_FLAG,DISTRIBUTOR_ID
+100,Nike,1313,Regulator System,Air Regulators,250,150,0,2012
+100,Nike,1314,Second Stage Regulator,Air Regulators,365,265,0,2012
+100,Nike,1330,Alternate Inflation Unit,Air Regulators,260,160,0,2001
+101,OBrien,1390,First Stage Regulator,Air Regulators,170,70,0,2000
